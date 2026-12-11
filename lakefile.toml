@@ -1,0 +1,5 @@
+name = "doubao-nobel-notch-signaling-cell-fate-med-skill"
+defaultTargets = ["NobelDaily"]
+
+[[lean_lib]]
+name = "NobelDaily"
